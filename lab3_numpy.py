@@ -80,7 +80,9 @@ print(marks[2])
 print(marks[:,2])
 # 3c. Print the average of each subject and the average of each student.
 print(marks.mean(axis=0))
-print(marks.mean(axis=1))
+student_averages = marks.mean(axis=1)
+print(student_averages)
+
 # 3d. Print the NAME of the student with the highest average.
 #     Hint: argmax gives a position; use it on `names`.
 print("Top student:", names[student_averages.argmax()])
